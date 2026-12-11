@@ -236,7 +236,7 @@ Research Interests:
 
 GitHub: [@vishnushanmukhi](https://github.com/vishnushanmukhi)
 
-Project Repository: [UAV Flight Simulator](https://github.com/vishnunushanmukhi/uav_flight_simulator)
+Project Repository: [UAV Flight Simulator](https://github.com/vishnushanmukhi/uav_flight_simulator/tree/main)
 
 ---
 
